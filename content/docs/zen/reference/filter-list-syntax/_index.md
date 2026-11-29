@@ -1,6 +1,6 @@
 ---
 title: Filter list syntax
-description: Syntax for the filter lists Zen supports, including comments and network rules.
+description: Syntax for the filter lists Zen supports, including comments, network rules, and cosmetic rules.
 aliases:
   - /docs/zen/reference/filter-list-synax/
 ---
@@ -8,6 +8,7 @@ aliases:
 {{< cards >}}
   {{< card link="/docs/zen/reference/filter-list-syntax/comments/" title="Comments" >}}
   {{< card link="/docs/zen/reference/filter-list-syntax/network-rules/" title="Network rules" >}}
+  {{< card link="/docs/zen/reference/filter-list-syntax/cosmetic-rules/" title="Cosmetic rules" >}}
 {{< /cards >}}
 
 ## See also
