@@ -1,6 +1,6 @@
 ---
 title: Filter list syntax
-description: Syntax for the filter lists Zen supports, including comments, network rules, and cosmetic rules.
+description: Syntax for the filter lists Zen supports, including comments, network rules, cosmetic rules, scriptlet rules, and JavaScript rules.
 aliases:
   - /docs/zen/reference/filter-list-synax/
 ---
@@ -9,6 +9,9 @@ aliases:
   {{< card link="/docs/zen/reference/filter-list-syntax/comments/" title="Comments" >}}
   {{< card link="/docs/zen/reference/filter-list-syntax/network-rules/" title="Network rules" >}}
   {{< card link="/docs/zen/reference/filter-list-syntax/cosmetic-rules/" title="Cosmetic rules" >}}
+  {{< card link="/docs/zen/reference/filter-list-syntax/scriptlet-rules/" title="Scriptlet rules" >}}
+  {{< card link="/docs/zen/reference/filter-list-syntax/javascript-rules/" title="JavaScript rules" >}}
+  {{< card link="/docs/zen/reference/filter-list-syntax/domain-lists/" title="Domain lists" >}}
 {{< /cards >}}
 
 ## See also
