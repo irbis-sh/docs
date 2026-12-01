@@ -68,7 +68,11 @@ params:
   images:
     - /images/og-irbis.jpg
 
+  page:
+    width: wide
+
   navbar:
+    width: wide
     displayTitle: false
     displayLogo: true
     logo:
@@ -79,6 +83,7 @@ params:
       height: 24
 
   footer:
+    width: wide
     displayCopyright: true
     displayPoweredBy: false
 

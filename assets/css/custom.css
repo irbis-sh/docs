@@ -211,3 +211,18 @@
     box-shadow: 2px 2px color(display-p3 0 .38 .24);
   }
 }
+
+/* Homepage cards: a soft glow from the bottom-right corner, tinted by --hue
+   (an OKLCH hue angle set per card in content/_index.md). */
+.home-card {
+  min-height: 10rem;
+  background:
+    radial-gradient(90% 110% at 100% 100%, oklch(0.9 0.08 var(--hue) / 0.5), transparent 70%),
+    radial-gradient(50% 60% at 0% 0%, oklch(0.97 0.02 var(--hue) / 0.35), transparent 70%);
+}
+
+.dark .home-card {
+  background:
+    radial-gradient(90% 110% at 100% 100%, oklch(0.45 0.12 var(--hue) / 0.25), transparent 70%),
+    radial-gradient(50% 60% at 0% 0%, oklch(0.3 0.04 var(--hue) / 0.1), transparent 70%);
+}

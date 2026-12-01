@@ -3,18 +3,42 @@ title: Irbis Documentation
 toc: false
 layout: hextra-home
 ---
-{{< hextra/hero-badge link="https://github.com/irbis-sh/docs">}}
-  <div class="hx:w-2 hx:h-2 hx:rounded-full hx:bg-primary-400"></div>
-  <span>View this documentation on GitHub</span>
-  {{< icon name="arrow-circle-right" attributes="height=14" >}}
-{{< /hextra/hero-badge >}}
-
-<div class="hx:mt-6 hx:mb-6">
+<div class="hx:mb-6">
 {{< hextra/hero-headline >}}
-  Welcome to Irbis documentation!
+  Irbis documentation
 {{< /hextra/hero-headline >}}
 </div>
 
-<div class="hx:mb-6">
-{{< hextra/hero-button text="Zen" link="docs/zen" >}}
+<div class="hx:mb-12">
+{{< hextra/hero-subtitle >}}
+  Guides and reference for Zen, the open-source ad-blocker and privacy guard for Windows, macOS and Linux.
+{{< /hextra/hero-subtitle >}}
 </div>
+
+<div class="hx:mb-12">
+{{< hextra/hero-button text="Get started" link="docs/zen" >}}
+</div>
+
+{{< hextra/feature-grid >}}
+  {{< hextra/feature-card
+    title="Troubleshoot"
+    class="home-card"
+    style="--hue: 230"
+    link="docs/zen/how-to/troubleshoot/"
+    subtitle="Fix common problems with Zen."
+  >}}
+  {{< hextra/feature-card
+    title="Filter list syntax"
+    class="home-card"
+    style="--hue: 290"
+    link="docs/zen/reference/filter-list-syntax/"
+    subtitle="Learn how to write your own rules."
+  >}}
+  {{< hextra/feature-card
+    title="Contribute"
+    class="home-card"
+    style="--hue: 350"
+    link="contribute/"
+    subtitle="Ways to help the project."
+  >}}
+{{< /hextra/feature-grid >}}
